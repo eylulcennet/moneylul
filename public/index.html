@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Moneylül</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-watermark"></div>
+
+  <main class="container">
+    <section id="home">
+      <div class="status">
+        <h1>Site under update</h1>
+        <p class="subtitle">
+          I’m rebuilding things behind the scenes.<br>
+          I’ll be back very soon.
+        </p>
+        <p class="subtitle tr">
+          Siteyi güncelliyorum.<br>
+          Çok yakında buradayım.
+        </p>
+      </div>
+
+      <div class="actions">
+        <button id="playBtn" class="btn primary">Play Moneylül</button>
+        <button id="surveyBtn" class="btn ghost">Leave feedback</button>
+      </div>
+
+      <div class="highscores">
+  <h3>🏆 High Scores</h3>
+  <div class="highscores-scroll">
+    <ul id="highScoreList"></ul>
+  </div>
+</div>
+
+    </section>
+    <section id="game" class="game hidden">
+
+      <div class="game-ui">
+        <button id="backToHome" class="btn ghost small">← Back</button>
+
+        <div>
+          Score <strong id="score">0</strong>
+        </div>
+
+        <div>
+          Round <strong id="round">1</strong>
+        </div>
+      </div>
+
+      <div class="top-scores-mini">
+        <h4>Top 3</h4>
+        <ol id="top3List"></ol>
+      </div>
+
+      <div class="cards">
+        <div class="card"><div class="card-inner">
+          <div class="card-front"><img src="assets/card-back.png"></div>
+          <div class="card-back"><img><div class="mix-actions hidden">
+        <button class="mix-safe">Safe</button>
+        <button class="mix-risky">Double or Nothing</button>
+      </div></div>
+        </div></div>
+
+        <div class="card"><div class="card-inner">
+          <div class="card-front"><img src="assets/card-back.png"></div>
+          <div class="card-back"><img><div class="mix-actions hidden">
+        <button class="mix-safe">Safe</button>
+        <button class="mix-risky">Double or Nothing</button>
+      </div></div>
+        </div></div>
+
+        <div class="card"><div class="card-inner">
+          <div class="card-front"><img src="assets/card-back.png"></div>
+          <div class="card-back"><img><div class="mix-actions hidden">
+        <button class="mix-safe">Safe</button>
+        <button class="mix-risky">Double or Nothing</button>
+      </div></div>
+        </div></div>
+
+        <div class="card"><div class="card-inner">
+          <div class="card-front"><img src="assets/card-back.png"></div>
+          <div class="card-back"><img><div class="mix-actions hidden">
+        <button class="mix-safe">Safe</button>
+        <button class="mix-risky">Take Risk</button>
+      </div></div>
+        </div></div>
+      </div>
+
+      <div class="game-actions">
+        <button id="peekBtn" class="btn ghost small">Peek (2)</button>
+        <button id="cashOutBtn" class="btn danger small">Cash out</button>
+      </div>
+    </section>
+  
+    <div id="scoreModal" class="modal hidden">
+      <div class="modal-card">
+        <h2 id="scoreTitle"></h2>
+        <p>Your score: <strong id="finalScore"></strong></p>
+
+        <div id="saveScoreArea" class="hidden">
+          <input id="playerNameInput" placeholder="Your name">
+        </div>
+
+        <div class="modal-actions">
+          <button id="saveScoreBtn" class="btn primary small">Save score</button>
+          <button id="closeScoreBtn" class="btn ghost small">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="survey" class="survey hidden">
+  <button id="backFromSurvey" class="btn ghost small">← Back</button>
+
+  <h2>While the site is updating…</h2>
+  <p class="survey-sub">
+    Got 30 seconds?<br>
+    Your answers help shape what comes next.
+  </p>
+
+  <form id="surveyForm">
+    <label>Why are you here?</label>
+        <select name="reason">
+          <option value="">Choose...</option>
+          <option value="Curiosity">Curiosity</option>
+          <option value="To Explore">Exploring</option>
+          <option value="To Review My Portfolio">Portfolio</option>
+          <option value="collaboration">Collaboration</option>
+        </select>
+
+        <label>Where did you find this site?</label>
+        <select name="source">
+          <option value="">Choose...</option>
+          <option value="linkedin">LinkedIn</option>
+          <option value="behance">Behance</option>
+          <option value="instagram">Instagram</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label>How did this site make you feel?</label>
+        <select name="feeling">
+          <option value="">Choose...</option>
+          <option value="inspiring">Inspired</option>
+          <option value="minimal">Minimal</option>
+          <option value="fun">Fun</option>
+          <option value="confusing">Confused</option>
+          <option value="unique">Unique</option>
+          <option value="no-idea">I'm Not Sure Yet</option>
+        </select>
+
+        <label class="optional">If you could add one thing to this site, what would it be?</label>
+        <input
+          name="suggestion"
+          type="text"
+          placeholder="Optional"
+        >
+
+        <label>Would you like to be notified about future updates?</label>
+        <select name="updates">
+          <option value="">Choose...</option>
+          <option value="yes">Yes</option>
+          <option value="maybe">Maybe Later</option>
+          <option value="no">No</option>
+        </select>
+
+        <label>What would make you come back in the future?</label>
+        <select name="return-reason">
+          <option value="">Choose...</option>
+          <option value="inspiration">For Inspiration</option>
+          <option value="fun">Just For Fun</option>
+          <option value="collaboration">For Collaboration</option>
+        </select>
+
+        <label>Would you consider working together?</label>
+        <select name="work-together">
+          <option value="">Choose...</option>
+          <option value="yes">Yes</option>
+        </select>
+
+        <label>Your email address (so I can reach out):</label>
+        <input
+          name="email"
+          type="email"
+          placeholder="ornek@email.com"
+          required
+        >
+
+    <button type="submit" class="btn primary full">
+      Send feedback
+    </button>
+  </form>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
